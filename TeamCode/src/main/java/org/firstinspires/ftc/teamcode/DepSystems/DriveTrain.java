@@ -32,10 +32,10 @@ public class DriveTrain {
 
         //set to run with/without encoder
 
-        FLD.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
-        BLD.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
-        FRD.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
-        BRD.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
+        FLD.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        BLD.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        FRD.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        BRD.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
         //set to magnetically brake
 
