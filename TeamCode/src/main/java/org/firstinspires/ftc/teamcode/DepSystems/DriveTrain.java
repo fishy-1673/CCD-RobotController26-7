@@ -5,6 +5,7 @@ package org.firstinspires.ftc.teamcode.DepSystems;
 import androidx.annotation.NonNull;
 
 import com.qualcomm.robotcore.hardware.DcMotor;
+import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class DriveTrain {
@@ -25,9 +26,9 @@ public class DriveTrain {
         BRD = hardwareMap.get(DcMotor.class, "RR");
 
         FLD.setDirection(DcMotor.Direction.REVERSE);
-        BLD.setDirection(DcMotor.Direction.REVERSE);
+        BLD.setDirection(DcMotor.Direction.FORWARD);
         FRD.setDirection(DcMotor.Direction.FORWARD);
-        BRD.setDirection(DcMotor.Direction.FORWARD);
+        BRD.setDirection(DcMotor.Direction.REVERSE);
 
         //set to run with/without encoder
 
