@@ -38,8 +38,8 @@ public class Auto_Omni_Side extends LinearOpMode {
 
         // Wait for the game to start (driver presses START)
         waitForStart();
-        omni.Drive(0.25,0,0);
-        Wait(1,"Driving");
+        omni.Drive(0.12,0,0);
+        Wait(0.8,"Driving");
         omni.Drive(0,0,0);
         Wait(1, "stop");
 

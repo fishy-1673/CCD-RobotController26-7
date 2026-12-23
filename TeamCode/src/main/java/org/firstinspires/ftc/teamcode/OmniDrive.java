@@ -62,23 +62,26 @@ public class OmniDrive extends LinearOpMode {
                 SP = clt;
                 Shoot.speed(SP);
             }
-            if (gamepad1.yWasPressed()){
+            if (gamepad1.bWasPressed()){
                 Take.ROS();
             }
-            if (gamepad1.yWasReleased()){
-                Take.OSS(true);
+            if (gamepad1.bWasReleased()){
+                Take.OSS(false);
             }
-            if (gamepad2.yWasPressed()){
+            if (gamepad1.yWasPressed()){
                 unlockedSP = !unlockedSP;
             }
             if (gamepad1.xWasPressed()){
-                islockIS = !islockIS;}
-            Take.intakeSpeed(drt);
-            if (gamepad1.xWasPressed()){
-                Take.intakeSpeed(0);
+                Take.intakeSpeed(-0.7);}
+            else{
+                Take.intakeSpeed(drt);}
+
+            if (gamepad1.aWasPressed()){
+                Take.OSS(true);
             }
-            else if (gamepad1.aWasPressed()){Take.intakeSpeed(1);}
-            else if (gamepad1.bWasPressed()){Take.intakeSpeed(-1);}
+            if (gamepad1.aWasReleased()){Take.OSS(false);}
+
+
 
 
             /*
@@ -95,7 +98,10 @@ public class OmniDrive extends LinearOpMode {
             // Show any telemetry deemed relevant
             telemetry.addData("Status", "Run Time: " + runtime.toString());
             telemetry.addLine(Omni.getTel() + Take.getTel());
-            //telemetry.addLine(" unlocked SP: " + unlockedSP + "locked InS: "+ islockIS +Shoot.getTel()+Index.getTel()+Take.getTel()))
+            telemetry.addLine(" unlocked SP: " + unlockedSP + "locked InS: "+ islockIS +Shoot.getTel()+Take.getTel()))
             telemetry.update();
         }
     }}
+
+
+//adb connect 192.168.43.1
