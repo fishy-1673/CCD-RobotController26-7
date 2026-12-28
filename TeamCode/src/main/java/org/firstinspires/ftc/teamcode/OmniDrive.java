@@ -98,7 +98,7 @@ public class OmniDrive extends LinearOpMode {
             // Show any telemetry deemed relevant
             telemetry.addData("Status", "Run Time: " + runtime.toString());
             telemetry.addLine(Omni.getTel() + Take.getTel());
-            telemetry.addLine(" unlocked SP: " + unlockedSP + "locked InS: "+ islockIS +Shoot.getTel()+Take.getTel()))
+            telemetry.addLine(" unlocked SP: " + unlockedSP + "locked InS: "+ islockIS +Shoot.getTel()+Take.getTel());
             telemetry.update();
         }
     }}
